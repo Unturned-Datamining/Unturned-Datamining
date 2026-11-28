@@ -43,8 +43,7 @@
 | (?i)bebpᴎx                                                                         | HiddenFromAllServerLists, Blocked |
 | (?i)bearbrlks                                                                      | HiddenFromAllServerLists, Blocked |
 | (?i)bebp?l[xk]                                                                     | HiddenFromAllServerLists, Blocked |
-| (?i)bebИbpkcklts                                                                   | HiddenFromAllServerLists, Blocked |
-| (?i)bebrcklts                                                                      | HiddenFromAllServerLists, Blocked |
+| (?i)beb[bkИpr]{0,3}k?cklts                                                         | HiddenFromAllServerLists, Blocked |
 | (?i)bebrИkИklts                                                                    | HiddenFromAllServerLists, Blocked |
 | (?i)beberklts                                                                      | HiddenFromAllServerLists, Blocked |
 | (?i)[bƅp][oe]{1,2}[bƅp]{0,2}[oe]{0,2}rlxklts                                       | HiddenFromAllServerLists, Blocked |
@@ -67,7 +66,7 @@
 | (?i)MAИHKPABTKlTSTPAHOMEWlPED2lll                                                  | HiddenFromAllServerLists, Blocked |
 | (?i)PEPELANDKlTS                                                                   | HiddenFromAllServerLists, Blocked |
 | (?i)PEPKALANDKlTS                                                                  | HiddenFromAllServerLists, Blocked |
-| (?i)PA3ДAЧAGTA(6&#124;vl)klts                                                      | HiddenFromAllServerLists, Blocked |
+| (?i)(?:PA3ДAЧA&#124;GlVEWAY)GTA(6&#124;vl)klts                                     | HiddenFromAllServerLists, Blocked |
 
 ## Description filters
 | Regex                                                           | BanFlags                          |
