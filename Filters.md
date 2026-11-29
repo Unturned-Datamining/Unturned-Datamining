@@ -44,7 +44,6 @@
 | (?i)bearbrlks                                                                      | HiddenFromAllServerLists, Blocked |
 | (?i)bebp?l[xk]                                                                     | HiddenFromAllServerLists, Blocked |
 | (?i)beb[bkИpr]{0,3}k?cklts                                                         | HiddenFromAllServerLists, Blocked |
-| (?i)bebrИkИklts                                                                    | HiddenFromAllServerLists, Blocked |
 | (?i)beberklts                                                                      | HiddenFromAllServerLists, Blocked |
 | (?i)bebr\w{0,4}(?:kltsltpalhome&#124;kltstpahome)                                  | HiddenFromAllServerLists, Blocked |
 | (?i)[bƅp][oe]{1,2}[bƅp]{0,2}[oe]{0,2}rlxklts                                       | HiddenFromAllServerLists, Blocked |
@@ -169,6 +168,5 @@
 | 85568392937045415 | HiddenFromAllServerLists, Blocked                 |
 | 85568392937051199 | HiddenFromAllServerLists, Blocked                 |
 | 85568392937051395 | HiddenFromAllServerLists, Blocked                 |
-| 90298471974564888 | HiddenFromAllServerLists, Blocked                 |
-| 90298507644443672 | HiddenFromAllServerLists, Blocked                 |
+| 90298531811911704 | HiddenFromAllServerLists, Blocked                 |
 | 85568392936895573 | MonetizationWarning                               |
