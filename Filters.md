@@ -46,14 +46,15 @@
 | (?i)beb[bkИpr]{0,3}k?cklts                                                         | HiddenFromAllServerLists, Blocked |
 | (?i)bebrИkИklts                                                                    | HiddenFromAllServerLists, Blocked |
 | (?i)beberklts                                                                      | HiddenFromAllServerLists, Blocked |
+| (?i)bebr\w{0,4}(?:kltsltpalhome&#124;kltstpahome)                                  | HiddenFromAllServerLists, Blocked |
 | (?i)[bƅp][oe]{1,2}[bƅp]{0,2}[oe]{0,2}rlxklts                                       | HiddenFromAllServerLists, Blocked |
 | (?i)b+[e3Э]+[bv]+[rp]+[k]+(?:[sc5]&#124;[z3])                                      | HiddenFromAllServerLists, Blocked |
 | (?i)[bƅ][e3Э][bƅ]p[nᴎИ]kc                                                          | HiddenFromAllServerLists, Blocked |
 | (?i)anarchyklts                                                                    | HiddenFromAllServerLists, Blocked |
 | (?i)ahara?klts                                                                     | HiddenFromAllServerLists, Blocked |
 | (?i)((ana&#124;ahЭ&#124;4ha)(rc&#124;Яc)hyklts)                                    | HiddenFromAllServerLists, Blocked |
-| (?i)ap\w{0,4}xИЯklts                                                               | HiddenFromAllServerLists, Blocked |
-| (?i)ah\w{0,4}xИЯklts                                                               | HiddenFromAllServerLists, Blocked |
+| (?i)ap\w{2,4}xИЯklts                                                               | HiddenFromAllServerLists, Blocked |
+| (?i)ah\w{2,4}xИЯklts                                                               | HiddenFromAllServerLists, Blocked |
 | (?i)axa\w{2,4}klts                                                                 | HiddenFromAllServerLists, Blocked |
 | (?i)ahaɅ\w{2,4}klts                                                                | HiddenFromAllServerLists, Blocked |
 | (?i)ahap\w{2,4}klts                                                                | HiddenFromAllServerLists, Blocked |
@@ -168,4 +169,6 @@
 | 85568392937045415 | HiddenFromAllServerLists, Blocked                 |
 | 85568392937051199 | HiddenFromAllServerLists, Blocked                 |
 | 85568392937051395 | HiddenFromAllServerLists, Blocked                 |
+| 90298471974564888 | HiddenFromAllServerLists, Blocked                 |
+| 90298507644443672 | HiddenFromAllServerLists, Blocked                 |
 | 85568392936895573 | MonetizationWarning                               |
