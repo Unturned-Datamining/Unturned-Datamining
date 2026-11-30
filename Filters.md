@@ -62,11 +62,7 @@
 | (?i)ah[aЭ][pЛ][xҳЖ][nᴎИ][rΓЯ]klts                                                  | HiddenFromAllServerLists, Blocked |
 | (?i)[bƅ]o(?:m&#124;rn&#124;w)[jЖxЭl]lklts                                          | HiddenFromAllServerLists, Blocked |
 | (?i)b\wm[ЖЭ]{2}lklts                                                               | HiddenFromAllServerLists, Blocked |
-| (?i)MlNECRAFTKlTSTPAHOMEWlPED2lll                                                  | HiddenFromAllServerLists, Blocked |
-| (?i)MAИHKPABTKlTSTPAHOMEWlPED2lll                                                  | HiddenFromAllServerLists, Blocked |
-| (?i)PEPELANDKlTS                                                                   | HiddenFromAllServerLists, Blocked |
-| (?i)PEPKALANDKlTS                                                                  | HiddenFromAllServerLists, Blocked |
-| (?i)(?:PA3ДAЧA&#124;GlVEWAY)GTA(6&#124;vl)klts                                     | HiddenFromAllServerLists, Blocked |
+| (?i)(?:MlNECRAFT&#124;MAlNCRAFT&#124;MAИHKPABT)KlTSTPAHOMEWlPED26ll                | HiddenFromAllServerLists, Blocked |
 
 ## Description filters
 | Regex                                                           | BanFlags                          |
@@ -168,5 +164,5 @@
 | 85568392937045415 | HiddenFromAllServerLists, Blocked                 |
 | 85568392937051199 | HiddenFromAllServerLists, Blocked                 |
 | 85568392937051395 | HiddenFromAllServerLists, Blocked                 |
-| 90298531811911704 | HiddenFromAllServerLists, Blocked                 |
+| 90298582562699288 | HiddenFromAllServerLists, Blocked                 |
 | 85568392936895573 | MonetizationWarning                               |
