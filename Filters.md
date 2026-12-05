@@ -63,6 +63,8 @@
 | (?i)[bƅ]o(?:m&#124;rn&#124;w)[jЖxЭl]lklts                                                                                                        | HiddenFromAllServerLists, Blocked |
 | (?i)b\wm[ЖЭ]{2}lklts                                                                                                                             | HiddenFromAllServerLists, Blocked |
 | (?i)(?:MlNECRAFT&#124;MAlNCRAFT&#124;MAИHKPABT&#124;TERRARlA&#124;ANlME&#124;AYE\w{0,4}KA?&#124;FREESRV)KlTSl?TPAl?HOMEl?WlPED(?:Oll2&#124;O4l2) | HiddenFromAllServerLists, Blocked |
+| (?i)JAlLServKlTSTPAHOMEWlPEDO4l2                                                                                                                 | HiddenFromAllServerLists, Blocked |
+| (?i)AZAZlNKlTSlTPAlHOMElWlPEDO4l2                                                                                                                | HiddenFromAllServerLists, Blocked |
 
 ## Description filters
 | Regex                                                           | BanFlags                          |
@@ -85,17 +87,19 @@
 | (?i)(discord.gg/FaMfByzqY2)                                     | HiddenFromAllServerLists, Blocked |
 
 ## Thumbnail filters
-| Regex                   | IconPreview | BanFlags                              |
-| ----------------------- | ----------- | ------------------------------------- |
-| (?i)(nightmaresoft)     |             | HiddenFromInternetServerList          |
-| (?i)(bebrix.shop)       |             | HiddenFromAllServerLists, Blocked     |
-| (?i)(trycloudflare.com) |             | Blocked, HiddenFromInternetServerList |
-| (?i)(ngrok-free.app)    |             | Blocked, HiddenFromInternetServerList |
-| (?i)(ngrok-free.dev)    |             | Blocked, HiddenFromInternetServerList |
-| (?i)(loca.lt)           |             | Blocked, HiddenFromInternetServerList |
-| (?i)(localtunnel.me)    |             | Blocked, HiddenFromInternetServerList |
-| (?i)(localhost.run)     |             | Blocked, HiddenFromInternetServerList |
-| (?i)(pinggy.link)       |             | Blocked, HiddenFromInternetServerList |
+| Regex                                      | IconPreview                                                                               | BanFlags                          |
+| ------------------------------------------ | ----------------------------------------------------------------------------------------- | --------------------------------- |
+| (?i)(nightmaresoft)                        |                                                                                           | HiddenFromInternetServerList      |
+| (?i)(bebrix.shop)                          |                                                                                           | HiddenFromAllServerLists, Blocked |
+| https://i.ibb.co/BV34YmZz/2225c7c01af6.jpg | ![https://i.ibb.co/BV34YmZz/2225c7c01af6.jpg](https://i.ibb.co/BV34YmZz/2225c7c01af6.jpg) | HiddenFromAllServerLists, Blocked |
+| https://i.ibb.co/4RQ4sZTH/72165fa08c31.png | ![https://i.ibb.co/4RQ4sZTH/72165fa08c31.png](https://i.ibb.co/4RQ4sZTH/72165fa08c31.png) | HiddenFromAllServerLists, Blocked |
+| (?i)(trycloudflare.com)                    |                                                                                           | HiddenFromAllServerLists          |
+| (?i)(ngrok-free.app)                       |                                                                                           | HiddenFromAllServerLists          |
+| (?i)(ngrok-free.dev)                       |                                                                                           | HiddenFromAllServerLists          |
+| (?i)(loca.lt)                              |                                                                                           | HiddenFromAllServerLists          |
+| (?i)(localtunnel.me)                       |                                                                                           | HiddenFromAllServerLists          |
+| (?i)(localhost.run)                        |                                                                                           | HiddenFromAllServerLists          |
+| (?i)(pinggy.link)                          |                                                                                           | HiddenFromAllServerLists          |
 
 ## SteamId filters
 | SteamId           | BanFlags                                          |
@@ -121,3 +125,4 @@
 | 85568392937051199 | HiddenFromAllServerLists, Blocked                 |
 | 85568392937051395 | HiddenFromAllServerLists, Blocked                 |
 | 85568392936895573 | MonetizationWarning, HiddenFromInternetServerList |
+| 85568392937069108 | MonetizationWarning, HiddenFromInternetServerList |
