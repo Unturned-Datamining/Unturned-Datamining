@@ -65,6 +65,8 @@
 | (?i)(?:MlNECRAFT&#124;MAlNCRAFT&#124;MAИHKPABT&#124;TERRARlA&#124;ANlME&#124;AYE\w{0,4}KA?&#124;FREESRV)KlTSl?TPAl?HOMEl?WlPED(?:Oll2&#124;O4l2) | HiddenFromAllServerLists, Blocked |
 | (?i)JAlLServKlTSTPAHOMEWlPEDO4l2                                                                                                                 | HiddenFromAllServerLists, Blocked |
 | (?i)AZAZlNKlTSlTPAlHOMElWlPEDO4l2                                                                                                                | HiddenFromAllServerLists, Blocked |
+| (?i)A3A3lNKlTSlTPAlHOMElWlPEDO4l2                                                                                                                | HiddenFromAllServerLists, Blocked |
+| (?i)JAИLServKlTSTPAHOMEWlPEDO4l2                                                                                                                 | HiddenFromAllServerLists, Blocked |
 
 ## Description filters
 | Regex                                                           | BanFlags                          |
