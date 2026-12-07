@@ -11,62 +11,58 @@
 | 120.220.76.203    | HiddenFromInternetServerList                      |
 | 110.42.96.41      | HiddenFromInternetServerList                      |
 | 111.170.155.49    | HiddenFromInternetServerList                      |
-| 95.163.229.228    | HiddenFromAllServerLists, Blocked                 |
-| 91.197.98.0/24    | HiddenFromAllServerLists, Blocked                 |
-| 130.49.149.0/24   | HiddenFromAllServerLists, Blocked                 |
-| 95.163.220.0/24   | HiddenFromAllServerLists, Blocked                 |
-| 79.174.80.0/24    | HiddenFromAllServerLists, Blocked                 |
-| 194.58.120.0/24   | HiddenFromAllServerLists, Blocked                 |
 
 ## Name filters
-| Regex                                                                                                                                            | BanFlags                          |
-| ------------------------------------------------------------------------------------------------------------------------------------------------ | --------------------------------- |
-| (?i)(Auschwitz&#124;Nazi&#124;Nazista&#124;AntiNegro&#124;AntiJew&#124;AntiJudeus)                                                               | HiddenFromAllServerLists, Blocked |
-| (?i)(nigger)                                                                                                                                     | HiddenFromAllServerLists, Blocked |
-| (?i)(cheat)                                                                                                                                      | HiddenFromAllServerLists, Blocked |
-| (?i)(hack)                                                                                                                                       | HiddenFromAllServerLists, Blocked |
-| (?i)(HypnoticClient)                                                                                                                             | HiddenFromAllServerLists, Blocked |
-| (?i)(CHЕАТ)                                                                                                                                      | HiddenFromInternetServerList      |
-| (?i)(ЛУЧШИЙ БECПЛAТНЫЙ ЧИT)                                                                                                                      | HiddenFromInternetServerList      |
-| (?i)(nolag)                                                                                                                                      | HiddenFromInternetServerList      |
-| (?i)(疯狂水世界)                                                                                                                                      | HiddenFromInternetServerList      |
-| (?i)(ZY臭鱼)                                                                                                                                       | HiddenFromInternetServerList      |
-| 酋源服                                                                                                                                              | HiddenFromInternetServerList      |
-| (?i)(QY酋源五服)                                                                                                                                     | HiddenFromInternetServerList      |
-| (?i)(QQ群l94684295)                                                                                                                               | HiddenFromInternetServerList      |
-| 前锋服l                                                                                                                                             | HiddenFromInternetServerList      |
-| TCD逃离塔科夫                                                                                                                                         | HiddenFromInternetServerList      |
-| (?i)[bƅp][e3Э][bƅp]{0,2}[rΓЯ][il][xҳЖ]                                                                                                           | HiddenFromAllServerLists, Blocked |
-| (?i)y[b6][nᴎИ]ba[nᴎИ][b6]om[xҳЖ]e[nᴎИ]                                                                                                           | HiddenFromAllServerLists, Blocked |
-| (?i)be[6b][rp][ᴎia]                                                                                                                              | HiddenFromAllServerLists, Blocked |
-| (?i)be6pᴎĸc                                                                                                                                      | HiddenFromAllServerLists, Blocked |
-| (?i)bebpᴎx                                                                                                                                       | HiddenFromAllServerLists, Blocked |
-| (?i)bearbrlks                                                                                                                                    | HiddenFromAllServerLists, Blocked |
-| (?i)bebp?l[xk]                                                                                                                                   | HiddenFromAllServerLists, Blocked |
-| (?i)beb[bkИpr]{0,3}k?cklts                                                                                                                       | HiddenFromAllServerLists, Blocked |
-| (?i)beberklts                                                                                                                                    | HiddenFromAllServerLists, Blocked |
-| (?i)bebr\w{0,4}(?:kltsltpalhome&#124;kltstpahome)                                                                                                | HiddenFromAllServerLists, Blocked |
-| (?i)[bƅp][oe]{1,2}[bƅp]{0,2}[oe]{0,2}rlxklts                                                                                                     | HiddenFromAllServerLists, Blocked |
-| (?i)b+[e3Э]+[bv]+[rp]+[k]+(?:[sc5]&#124;[z3])                                                                                                    | HiddenFromAllServerLists, Blocked |
-| (?i)[bƅ][e3Э][bƅ]p[nᴎИ]kc                                                                                                                        | HiddenFromAllServerLists, Blocked |
-| (?i)anarchyklts                                                                                                                                  | HiddenFromAllServerLists, Blocked |
-| (?i)ahara?klts                                                                                                                                   | HiddenFromAllServerLists, Blocked |
-| (?i)(ahЭ&#124;4ha)Яchyklts                                                                                                                       | HiddenFromAllServerLists, Blocked |
-| (?i)ap\w{2,4}xИЯklts                                                                                                                             | HiddenFromAllServerLists, Blocked |
-| (?i)ah\w{2,4}xИЯklts                                                                                                                             | HiddenFromAllServerLists, Blocked |
-| (?i)axa\w{2,4}klts                                                                                                                               | HiddenFromAllServerLists, Blocked |
-| (?i)ahaɅ\w{2,4}klts                                                                                                                              | HiddenFromAllServerLists, Blocked |
-| (?i)ahap\w{2,4}klts                                                                                                                              | HiddenFromAllServerLists, Blocked |
-| (?i)ahar\w{2,4}klts                                                                                                                              | HiddenFromAllServerLists, Blocked |
-| (?i)ana[rЯ]\w{2,4}klts                                                                                                                           | HiddenFromAllServerLists, Blocked |
-| (?i)ah[aЭ][pЛ][xҳЖ][nᴎИ][rΓЯ]klts                                                                                                                | HiddenFromAllServerLists, Blocked |
-| (?i)[bƅ]o(?:m&#124;rn&#124;w)[jЖxЭl]lklts                                                                                                        | HiddenFromAllServerLists, Blocked |
-| (?i)b\wm[ЖЭ]{2}lklts                                                                                                                             | HiddenFromAllServerLists, Blocked |
-| (?i)(?:MlNECRAFT&#124;MAlNCRAFT&#124;MAИHKPABT&#124;TERRARlA&#124;ANlME&#124;AYE\w{0,4}KA?&#124;FREESRV)KlTSl?TPAl?HOMEl?WlPED(?:Oll2&#124;O4l2) | HiddenFromAllServerLists, Blocked |
-| (?i)JAlLServKlTSTPAHOMEWlPEDO4l2                                                                                                                 | HiddenFromAllServerLists, Blocked |
-| (?i)AZAZlNKlTSlTPAlHOMElWlPEDO4l2                                                                                                                | HiddenFromAllServerLists, Blocked |
-| (?i)A3A3lNKlTSlTPAlHOMElWlPEDO4l2                                                                                                                | HiddenFromAllServerLists, Blocked |
-| (?i)JAИLServKlTSTPAHOMEWlPEDO4l2                                                                                                                 | HiddenFromAllServerLists, Blocked |
+| Regex                                                                                                                                            | BanFlags                                                   |
+| ------------------------------------------------------------------------------------------------------------------------------------------------ | ---------------------------------------------------------- |
+| (?i)(Auschwitz&#124;Nazi&#124;Nazista&#124;AntiNegro&#124;AntiJew&#124;AntiJudeus)                                                               | HiddenFromAllServerLists, Blocked                          |
+| (?i)(nigger)                                                                                                                                     | HiddenFromAllServerLists, Blocked                          |
+| (?i)(cheat)                                                                                                                                      | HiddenFromAllServerLists, Blocked                          |
+| (?i)(hack)                                                                                                                                       | HiddenFromAllServerLists, Blocked                          |
+| (?i)(HypnoticClient)                                                                                                                             | HiddenFromAllServerLists, Blocked                          |
+| (?i)(CHЕАТ)                                                                                                                                      | HiddenFromInternetServerList                               |
+| (?i)(ЛУЧШИЙ БECПЛAТНЫЙ ЧИT)                                                                                                                      | HiddenFromInternetServerList                               |
+| (?i)(nolag)                                                                                                                                      | HiddenFromInternetServerList                               |
+| (?i)(疯狂水世界)                                                                                                                                      | HiddenFromInternetServerList                               |
+| (?i)(ZY臭鱼)                                                                                                                                       | HiddenFromInternetServerList                               |
+| 酋源服                                                                                                                                              | HiddenFromInternetServerList                               |
+| (?i)(QY酋源五服)                                                                                                                                     | HiddenFromInternetServerList                               |
+| (?i)(QQ群l94684295)                                                                                                                               | HiddenFromInternetServerList                               |
+| 前锋服l                                                                                                                                             | HiddenFromInternetServerList                               |
+| TCD逃离塔科夫                                                                                                                                         | HiddenFromInternetServerList                               |
+| (?i)[bƅp][e3Э][bƅp]{0,2}[rΓЯ][il][xҳЖ]                                                                                                           | HiddenFromAllServerLists, Blocked                          |
+| (?i)y[b6][nᴎИ]ba[nᴎИ][b6]om[xҳЖ]e[nᴎИ]                                                                                                           | HiddenFromAllServerLists, Blocked                          |
+| (?i)be[6b][rp][ᴎia]                                                                                                                              | HiddenFromAllServerLists, Blocked                          |
+| (?i)be6pᴎĸc                                                                                                                                      | HiddenFromAllServerLists, Blocked                          |
+| (?i)bebpᴎx                                                                                                                                       | HiddenFromAllServerLists, Blocked                          |
+| (?i)bearbrlks                                                                                                                                    | HiddenFromAllServerLists, Blocked                          |
+| (?i)bebp?l[xk]                                                                                                                                   | HiddenFromAllServerLists, Blocked                          |
+| (?i)beb[bkИpr]{0,3}k?cklts                                                                                                                       | HiddenFromAllServerLists, Blocked                          |
+| (?i)beberklts                                                                                                                                    | HiddenFromAllServerLists, Blocked                          |
+| (?i)bebr\w{0,4}(?:kltsltpalhome&#124;kltstpahome)                                                                                                | HiddenFromAllServerLists, Blocked                          |
+| (?i)[bƅp][oe]{1,2}[bƅp]{0,2}[oe]{0,2}rlxklts                                                                                                     | HiddenFromAllServerLists, Blocked                          |
+| (?i)b+[e3Э]+[bv]+[rp]+[k]+(?:[sc5]&#124;[z3])                                                                                                    | HiddenFromAllServerLists, Blocked                          |
+| (?i)[bƅ][e3Э][bƅ]p[nᴎИ]kc                                                                                                                        | HiddenFromAllServerLists, Blocked                          |
+| (?i)anarchyklts                                                                                                                                  | HiddenFromAllServerLists, Blocked                          |
+| (?i)ahara?klts                                                                                                                                   | HiddenFromAllServerLists, Blocked                          |
+| (?i)(ahЭ&#124;4ha)Яchyklts                                                                                                                       | HiddenFromAllServerLists, Blocked                          |
+| (?i)ap\w{2,4}xИЯklts                                                                                                                             | HiddenFromAllServerLists, Blocked                          |
+| (?i)ah\w{2,4}xИЯklts                                                                                                                             | HiddenFromAllServerLists, Blocked                          |
+| (?i)axa\w{2,4}klts                                                                                                                               | HiddenFromAllServerLists, Blocked                          |
+| (?i)ahaɅ\w{2,4}klts                                                                                                                              | HiddenFromAllServerLists, Blocked                          |
+| (?i)ahap\w{2,4}klts                                                                                                                              | HiddenFromAllServerLists, Blocked                          |
+| (?i)ahar\w{2,4}klts                                                                                                                              | HiddenFromAllServerLists, Blocked                          |
+| (?i)ana[rЯ]\w{2,4}klts                                                                                                                           | HiddenFromAllServerLists, Blocked                          |
+| (?i)ah[aЭ][pЛ][xҳЖ][nᴎИ][rΓЯ]klts                                                                                                                | HiddenFromAllServerLists, Blocked                          |
+| (?i)[bƅ]o(?:m&#124;rn&#124;w)[jЖxЭl]lklts                                                                                                        | HiddenFromAllServerLists, Blocked                          |
+| (?i)b\wm[ЖЭ]{2}lklts                                                                                                                             | HiddenFromAllServerLists, Blocked                          |
+| (?i)(?:MlNECRAFT&#124;MAlNCRAFT&#124;MAИHKPABT&#124;TERRARlA&#124;ANlME&#124;AYE\w{0,4}KA?&#124;FREESRV)KlTSl?TPAl?HOMEl?WlPED(?:Oll2&#124;O4l2) | HiddenFromAllServerLists, Blocked                          |
+| (?i)JAlLServKlTSTPAHOMEWlPEDO4l2                                                                                                                 | HiddenFromAllServerLists, Blocked                          |
+| (?i)AZAZlNKlTSlTPAlHOMElWlPEDO4l2                                                                                                                | HiddenFromAllServerLists, Blocked                          |
+| (?i)A3A3lNKlTSlTPAlHOMElWlPEDO4l2                                                                                                                | HiddenFromAllServerLists, Blocked                          |
+| (?i)JAИLServKlTSTPAHOMEWlPEDO4l2                                                                                                                 | HiddenFromAllServerLists, Blocked                          |
+| (?i)HONEYBUNNYKlTSlTPAlHOMElWlPEDO4l2                                                                                                            | HiddenFromAllServerLists, Blocked                          |
+| (?i)UNTURNEADOS                                                                                                                                  | MonetizationWarning, Blocked, HiddenFromInternetServerList |
 
 ## Description filters
 | Regex                                                           | BanFlags                          |
@@ -104,27 +100,20 @@
 | (?i)(pinggy.link)                          |                                                                                           | HiddenFromAllServerLists          |
 
 ## SteamId filters
-| SteamId           | BanFlags                                          |
-| ----------------- | ------------------------------------------------- |
-| 85568392936892330 | MonetizationWarning, HiddenFromInternetServerList |
-| 85568392936404707 | HiddenFromInternetServerList                      |
-| 85568392936620062 | HiddenFromInternetServerList                      |
-| 85568392936891964 | HiddenFromInternetServerList                      |
-| 85568392936763985 | HiddenFromInternetServerList                      |
-| 85568392936746042 | HiddenFromInternetServerList                      |
-| 85568392936900568 | HiddenFromInternetServerList                      |
-| 85568392936901446 | HiddenFromInternetServerList                      |
-| 85568392936901447 | HiddenFromInternetServerList                      |
-| 85568392936904765 | HiddenFromInternetServerList                      |
-| 85568392936588504 | HiddenFromInternetServerList                      |
-| 85568392936898246 | HiddenFromAllServerLists, Blocked                 |
-| 85568392937026101 | HiddenFromAllServerLists, Blocked                 |
-| 85568392937026103 | HiddenFromAllServerLists, Blocked                 |
-| 85568392937033359 | HiddenFromAllServerLists, Blocked                 |
-| 85568392937039918 | HiddenFromAllServerLists, Blocked                 |
-| 85568392937045212 | HiddenFromAllServerLists, Blocked                 |
-| 85568392937045415 | HiddenFromAllServerLists, Blocked                 |
-| 85568392937051199 | HiddenFromAllServerLists, Blocked                 |
-| 85568392937051395 | HiddenFromAllServerLists, Blocked                 |
-| 85568392936895573 | MonetizationWarning, HiddenFromInternetServerList |
-| 85568392937069108 | MonetizationWarning, HiddenFromInternetServerList |
+| SteamId           | BanFlags                                                   |
+| ----------------- | ---------------------------------------------------------- |
+| 85568392936892330 | MonetizationWarning, HiddenFromInternetServerList          |
+| 85568392936404707 | HiddenFromInternetServerList                               |
+| 85568392936620062 | HiddenFromInternetServerList                               |
+| 85568392936891964 | HiddenFromInternetServerList                               |
+| 85568392936763985 | HiddenFromInternetServerList                               |
+| 85568392936746042 | HiddenFromInternetServerList                               |
+| 85568392936900568 | HiddenFromInternetServerList                               |
+| 85568392936901446 | HiddenFromInternetServerList                               |
+| 85568392936901447 | HiddenFromInternetServerList                               |
+| 85568392936904765 | HiddenFromInternetServerList                               |
+| 85568392936588504 | HiddenFromInternetServerList                               |
+| 85568392936895573 | MonetizationWarning, Blocked, HiddenFromInternetServerList |
+| 85568392937069108 | MonetizationWarning, Blocked, HiddenFromInternetServerList |
+| 85568392937134213 | MonetizationWarning, Blocked, HiddenFromInternetServerList |
+| 85568392936583661 | MonetizationWarning, Blocked, HiddenFromInternetServerList |
