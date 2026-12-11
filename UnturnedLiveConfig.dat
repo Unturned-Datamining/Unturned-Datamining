@@ -1,6 +1,14 @@
 MainMenuAlert
 {
-	Id 0
+	Id 96
+	Header Winter 2026 Community Blog
+	Body As we approach the end of the year, we wanted to highlight some recent community-made content worth checking out!
+	Color #f0f0f0
+	Link https://blog.smartlydressedgames.com/posts/2026-12-10-winter-community-blog/
+	IconURL https://cdn.smartlydressedgames.com/Images/blog-news.png
+	UseTimeWindow true
+	StartTime 2026-12-09
+	EndTime 2026-12-18
 }
 MainMenuWorkshop
 {
