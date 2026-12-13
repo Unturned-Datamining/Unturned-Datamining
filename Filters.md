@@ -14,6 +14,7 @@
 | 89.108.88.248     | HiddenFromAllServerLists, Blocked                 |
 | 194.67.100.150    | HiddenFromAllServerLists, Blocked                 |
 | 194.67.100.205    | HiddenFromAllServerLists, Blocked                 |
+| 195.208.119.9     | HiddenFromAllServerLists, Blocked                 |
 
 ## Name filters
 | Regex                                                                                                                                                                                                                                                                        | BanFlags                                                   |
