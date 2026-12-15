@@ -58,6 +58,9 @@ ItemStore
 		1383
 		1394
 	]
+	SaleTitle Steam Winter Sale
+	SaleStart 2026-12-17 17:55:00
+	SaleEnd 2027-01-04 18:05:00
 }
 ItemCrafting
 {
