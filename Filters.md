@@ -16,6 +16,7 @@
 | 194.67.100.0/24   | HiddenFromAllServerLists, Blocked                 |
 | 195.208.119.9     | HiddenFromAllServerLists, Blocked                 |
 | 130.49.148.197    | HiddenFromAllServerLists, Blocked                 |
+| 130.49.148.65     | HiddenFromAllServerLists, Blocked                 |
 
 ## Name filters
 | Regex                                                                                                                                                                                                                                                                                                                  | BanFlags                          |
@@ -118,3 +119,6 @@
 | 85568392936901447 | HiddenFromInternetServerList                      |
 | 85568392936904765 | HiddenFromInternetServerList                      |
 | 85568392936588504 | HiddenFromInternetServerList                      |
+| 85568392937163055 | HiddenFromAllServerLists, Blocked                 |
+| 85568392937163054 | HiddenFromAllServerLists, Blocked                 |
+| 85568392937163061 | HiddenFromAllServerLists, Blocked                 |
