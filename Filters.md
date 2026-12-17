@@ -15,8 +15,7 @@
 | 89.108.88.248     | HiddenFromAllServerLists, Blocked                 |
 | 194.67.100.0/24   | HiddenFromAllServerLists, Blocked                 |
 | 195.208.119.9     | HiddenFromAllServerLists, Blocked                 |
-| 130.49.148.197    | HiddenFromAllServerLists, Blocked                 |
-| 130.49.148.65     | HiddenFromAllServerLists, Blocked                 |
+| 130.49.148.0/24   | HiddenFromAllServerLists, Blocked                 |
 | 195.208.2.21      | HiddenFromAllServerLists, Blocked                 |
 
 ## Name filters
@@ -71,6 +70,7 @@
 | (?i)A[3Z]A[3Z]lNKlTSlTPAlHOMElWlPEDO4l2                                                                                                                                                                                                                                                                                | HiddenFromAllServerLists, Blocked |
 | (?i)(?:H[oaeui]\w{5}NNY)KlTSlTPAlHOMElWlPEDO4l2                                                                                                                                                                                                                                                                        | HiddenFromAllServerLists, Blocked |
 | (?i)THEBESTKlTSTPAHOMEWlPEDl5l2                                                                                                                                                                                                                                                                                        | HiddenFromAllServerLists, Blocked |
+| (?i)ɅYЧШИИKlTSTPAHOMEWlPEDl7l2                                                                                                                                                                                                                                                                                         | HiddenFromAllServerLists, Blocked |
 
 ## Description filters
 | Regex                                                           | BanFlags                          |
