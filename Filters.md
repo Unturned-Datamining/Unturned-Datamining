@@ -71,6 +71,7 @@
 | (?i)(?:H[oaeui]\w{5}NNY)KlTSlTPAlHOMElWlPEDO4l2                                                                                                                                                                                                                                                                        | HiddenFromAllServerLists, Blocked |
 | (?i)THEBESTKlTSTPAHOMEWlPEDl5l2                                                                                                                                                                                                                                                                                        | HiddenFromAllServerLists, Blocked |
 | (?i)ɅYЧШИИKlTSTPAHOMEWlPEDl7l2                                                                                                                                                                                                                                                                                         | HiddenFromAllServerLists, Blocked |
+| (?i)ɅYЧШblИKlTSTPAHOMEWlPEDl8l2                                                                                                                                                                                                                                                                                        | HiddenFromAllServerLists, Blocked |
 
 ## Description filters
 | Regex                                                           | BanFlags                          |
