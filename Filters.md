@@ -19,6 +19,7 @@
 | 195.208.2.21      | HiddenFromAllServerLists, Blocked                 |
 | 194.67.121.102    | HiddenFromAllServerLists, Blocked                 |
 | 194.67.92.56      | HiddenFromAllServerLists, Blocked                 |
+| 194.58.103.21     | HiddenFromAllServerLists, Blocked                 |
 
 ## Name filters
 | Regex                                                                                                                                                                                                                                                                                                                  | BanFlags                          |
@@ -73,8 +74,8 @@
 | (?i)A[3Z]A[3Z]lNKlTSlTPAlHOMElWlPEDO4l2                                                                                                                                                                                                                                                                                | HiddenFromAllServerLists, Blocked |
 | (?i)(?:H[oaeui]\w{5}NNY)KlTSlTPAlHOMElWlPEDO4l2                                                                                                                                                                                                                                                                        | HiddenFromAllServerLists, Blocked |
 | (?i)THEBESTKlTSTPAHOMEWlPEDl5l2                                                                                                                                                                                                                                                                                        | HiddenFromAllServerLists, Blocked |
-| (?i)RUSSlAKlTSlTPAlHOMElWlPEDl8l2                                                                                                                                                                                                                                                                                      | HiddenFromAllServerLists, Blocked |
-| (?i)ɅY\w{2,4}ИKlTSTPAHOMEWlPEDl\dl2                                                                                                                                                                                                                                                                                    | HiddenFromAllServerLists, Blocked |
+| (?i)R[aeilou]{1,2}SSlAKlTSlTPAlHOMElWlPEDl8l2                                                                                                                                                                                                                                                                          | HiddenFromAllServerLists, Blocked |
+| (?i)\w?[ɅY]\w?[ɅY]\w{2,4}ИKlTSTPAHOMEWlPEDl\dl2                                                                                                                                                                                                                                                                        | HiddenFromAllServerLists, Blocked |
 
 ## Description filters
 | Regex                                                           | BanFlags                          |
