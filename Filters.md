@@ -20,6 +20,7 @@
 | 194.67.121.102    | HiddenFromAllServerLists, Blocked                 |
 | 194.67.92.56      | HiddenFromAllServerLists, Blocked                 |
 | 194.58.103.21     | HiddenFromAllServerLists, Blocked                 |
+| 212.193.190.202   | HiddenFromAllServerLists, Blocked                 |
 
 ## Name filters
 | Regex                                                                                                                                                                                                                                                                                                                  | BanFlags                          |
