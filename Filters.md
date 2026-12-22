@@ -22,6 +22,7 @@
 | 194.58.103.21     | HiddenFromAllServerLists, Blocked                 |
 | 212.193.190.202   | HiddenFromAllServerLists, Blocked                 |
 | 212.193.180.145   | HiddenFromAllServerLists, Blocked                 |
+| 212.193.180.202   | HiddenFromAllServerLists, Blocked                 |
 
 ## Name filters
 | Regex                                                                              | BanFlags                          |
