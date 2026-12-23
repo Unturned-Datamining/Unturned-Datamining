@@ -177,6 +177,14 @@ public abstract class TransportBase_SteamNetworkingSockets : TransportBase
         item5.m_eValue = ESteamNetworkingConfigValue.k_ESteamNetworkingConfig_TimeoutConnected;
         item5.m_val.m_int32 = 30000;
         list.Add(item5);
+        if (SDG.Unturned.Provider.configData.Server.Disable_ICE)
+        {
+            SteamNetworkingConfigValue_t item6 = default(SteamNetworkingConfigValue_t);
+            item6.m_eDataType = ESteamNetworkingConfigDataType.k_ESteamNetworkingConfig_Int32;
+            item6.m_eValue = ESteamNetworkingConfigValue.k_ESteamNetworkingConfig_P2P_Transport_ICE_Enable;
+            item6.m_val.m_int32 = 0;
+            list.Add(item6);
+        }
         return list;
     }
 

@@ -1,3 +1,4 @@
+using System;
 using UnityEngine;
 
 namespace SDG.Unturned;
@@ -8,8 +9,10 @@ namespace SDG.Unturned;
 /// </summary>
 public class MythicalEffectController : MonoBehaviour
 {
+    [NonSerialized]
     public GameObject systemPrefab;
 
+    [NonSerialized]
     public Transform systemTransform;
 
     private bool _isMythicalEffectEnabled = true;
@@ -54,7 +57,7 @@ public class MythicalEffectController : MonoBehaviour
     {
         if (systemTransform != null)
         {
-            Object.Destroy(systemTransform.gameObject);
+            UnityEngine.Object.Destroy(systemTransform.gameObject);
             systemTransform = null;
         }
     }
@@ -63,7 +66,7 @@ public class MythicalEffectController : MonoBehaviour
     {
         if (systemTransform != null)
         {
-            Object.Destroy(systemTransform.gameObject);
+            UnityEngine.Object.Destroy(systemTransform.gameObject);
             systemTransform = null;
         }
     }
@@ -80,14 +83,14 @@ public class MythicalEffectController : MonoBehaviour
             if (systemTransform == null && systemPrefab != null)
             {
                 base.transform.GetPositionAndRotation(out var position, out var rotation);
-                systemTransform = Object.Instantiate(systemPrefab, position, rotation).transform;
+                systemTransform = UnityEngine.Object.Instantiate(systemPrefab, position, rotation).transform;
                 systemTransform.name = "System";
                 systemTransform.localScale = base.transform.localScale;
             }
         }
         else if (systemTransform != null)
         {
-            Object.Destroy(systemTransform.gameObject);
+            UnityEngine.Object.Destroy(systemTransform.gameObject);
             systemTransform = null;
         }
     }

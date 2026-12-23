@@ -1,9 +1,9 @@
 using System;
+using System.Collections;
 using System.Collections.Generic;
 using System.Reflection;
 using UnityEngine;
 using UnityEngine.Events;
-using UnityEngine.EventSystems;
 
 namespace SDG.Unturned;
 
@@ -11,14 +11,25 @@ public static class StaticUnityEventPrevention
 {
     private class TypeInfo
     {
-        public FieldInfo[] unityEventFields;
+        /// <summary>
+        /// Fields which are, or could contain, a unity event or a reference to another prefab.
+        /// Null if there are none.
+        /// </summary>
+        public FieldInfo[] fields;
+
+        /// <summary>
+        /// True while fields are being gathered. Only visible to types which (indirectly) contain themselves.
+        /// </summary>
+        public bool isGatheringFields;
     }
 
     private static List<MonoBehaviour> components;
 
-    private static Dictionary<Type, TypeInfo> cachedTypeInfo;
+    private static Queue<GameObject> pendingValidation;
 
-    private static List<FieldInfo> tempFields;
+    private static HashSet<int> visitedGameObjects;
+
+    private static Dictionary<Type, TypeInfo> cachedTypeInfo;
 
     private static FieldInfo m_PersistentCalls;
 
@@ -37,77 +48,102 @@ public static class StaticUnityEventPrevention
     public static bool Validate(GameObject gameObject)
     {
         bool flag = true;
-        components.Clear();
-        gameObject.GetComponentsInChildren(includeInactive: true, components);
-        foreach (MonoBehaviour component in components)
+        visitedGameObjects.Clear();
+        pendingValidation.Clear();
+        AddGameObjectToValidate(gameObject);
+        GameObject result;
+        while (pendingValidation.TryDequeue(out result))
         {
-            if (component == null)
+            components.Clear();
+            result.GetComponentsInChildren(includeInactive: true, components);
+            foreach (MonoBehaviour component in components)
             {
-                continue;
-            }
-            Type type = component.GetType();
-            if (typeof(EventTrigger).IsAssignableFrom(type))
-            {
-                EventTrigger eventTrigger = component as EventTrigger;
-                if (eventTrigger != null)
+                if (!(component == null))
                 {
-                    bool flag2 = ValidateEventTrigger(eventTrigger);
-                    flag = flag && flag2;
-                    continue;
-                }
-            }
-            TypeInfo typeInfo = GetTypeInfo(type);
-            if (typeInfo.unityEventFields == null)
-            {
-                continue;
-            }
-            FieldInfo[] unityEventFields = typeInfo.unityEventFields;
-            foreach (FieldInfo fieldInfo in unityEventFields)
-            {
-                if (!(fieldInfo.GetValue(component) is UnityEventBase unityEventBase))
-                {
-                    continue;
-                }
-                object value = m_PersistentCalls.GetValue(unityEventBase);
-                for (int j = 0; j < unityEventBase.GetPersistentEventCount(); j++)
-                {
-                    if (!ValidateUnityEvent(unityEventBase, value, j, out var reason))
-                    {
-                        if (!string.IsNullOrEmpty(reason) && (bool)Assets.shouldValidateAssets && (Assets.currentAsset != null || Assets.currentMasterBundle != null))
-                        {
-                            UnturnedLog.warn($"Deactivating UnityEvent {component.GetSceneHierarchyPath()} {type} {fieldInfo.Name} Reason: {reason} (Asset: {Assets.currentAsset?.FriendlyNameWithFriendlyType} Bundle: {Assets.currentMasterBundle?.assetBundleName})");
-                        }
-                        unityEventBase.SetPersistentListenerState(j, UnityEventCallState.Off);
-                        flag = false;
-                    }
+                    flag &= ValidateFields(component, component, null);
                 }
             }
         }
         return flag;
     }
 
-    private static bool ValidateEventTrigger(EventTrigger eventTrigger)
+    private static void AddGameObjectToValidate(GameObject rootGameObject)
+    {
+        if (visitedGameObjects.Add(rootGameObject.GetInstanceID()))
+        {
+            pendingValidation.Enqueue(rootGameObject);
+        }
+    }
+
+    private static bool ValidateFields(object owner, MonoBehaviour component, FieldInfo componentField)
+    {
+        TypeInfo typeInfo = GetTypeInfo(owner.GetType());
+        if (typeInfo.fields == null)
+        {
+            return true;
+        }
+        bool flag = true;
+        FieldInfo[] fields = typeInfo.fields;
+        foreach (FieldInfo fieldInfo in fields)
+        {
+            flag &= ValidateFieldValue(fieldInfo.GetValue(owner), component, componentField ?? fieldInfo);
+        }
+        return flag;
+    }
+
+    private static bool ValidateFieldValue(object value, MonoBehaviour component, FieldInfo componentField)
+    {
+        if (value == null)
+        {
+            return true;
+        }
+        if (value is UnityEngine.Object @object)
+        {
+            if (@object != null)
+            {
+                if (@object is Component component2)
+                {
+                    AddGameObjectToValidate(component2.transform.root.gameObject);
+                }
+                else if (@object is GameObject gameObject)
+                {
+                    AddGameObjectToValidate(gameObject.transform.root.gameObject);
+                }
+            }
+            return true;
+        }
+        bool flag = true;
+        if (value is IList list)
+        {
+            {
+                foreach (object item in list)
+                {
+                    flag &= ValidateFieldValue(item, component, componentField);
+                }
+                return flag;
+            }
+        }
+        if (value is UnityEventBase unityEvent)
+        {
+            flag &= ValidatePersistentCalls(unityEvent, component, componentField);
+        }
+        return flag & ValidateFields(value, component, componentField);
+    }
+
+    private static bool ValidatePersistentCalls(UnityEventBase unityEvent, MonoBehaviour component, FieldInfo componentField)
     {
         bool result = true;
-        foreach (EventTrigger.Entry trigger in eventTrigger.triggers)
+        object value = m_PersistentCalls.GetValue(unityEvent);
+        for (int i = 0; i < unityEvent.GetPersistentEventCount(); i++)
         {
-            UnityEventBase callback = trigger.callback;
-            if (callback == null)
+            if (!ValidateUnityEvent(unityEvent, value, i, out var reason))
             {
-                continue;
-            }
-            object value = m_PersistentCalls.GetValue(callback);
-            for (int i = 0; i < callback.GetPersistentEventCount(); i++)
-            {
-                if (!ValidateUnityEvent(callback, value, i, out var reason))
+                if (!string.IsNullOrEmpty(reason) && (bool)Assets.shouldValidateAssets && (Assets.currentAsset != null || Assets.currentMasterBundle != null))
                 {
-                    if (!string.IsNullOrEmpty(reason) && (bool)Assets.shouldValidateAssets && (Assets.currentAsset != null || Assets.currentMasterBundle != null))
-                    {
-                        UnturnedLog.warn($"Deactivating UnityEvent {eventTrigger.GetSceneHierarchyPath()} EventTrigger {trigger.eventID} Reason: {reason} (Asset: {Assets.currentAsset?.FriendlyNameWithFriendlyType} Bundle: {Assets.currentMasterBundle?.assetBundleName})");
-                    }
-                    callback.SetPersistentListenerState(i, UnityEventCallState.Off);
-                    result = false;
+                    UnturnedLog.warn($"Deactivating UnityEvent {component.GetSceneHierarchyPath()} {component.GetType()} {componentField.Name} Reason: {reason} (Asset: {Assets.currentAsset?.FriendlyNameWithFriendlyType} Bundle: {Assets.currentMasterBundle?.assetBundleName})");
                 }
+                unityEvent.SetPersistentListenerState(i, UnityEventCallState.Off);
+                result = false;
             }
         }
         return result;
@@ -195,34 +231,83 @@ public static class StaticUnityEventPrevention
             return value;
         }
         value = new TypeInfo();
-        tempFields.Clear();
+        value.isGatheringFields = true;
+        cachedTypeInfo.Add(type, value);
+        List<FieldInfo> list = new List<FieldInfo>();
         Type type2 = type;
         do
         {
             FieldInfo[] fields = type2.GetFields(BindingFlags.DeclaredOnly | BindingFlags.Instance | BindingFlags.Public | BindingFlags.NonPublic);
             foreach (FieldInfo fieldInfo in fields)
             {
-                if (typeof(UnityEventBase).IsAssignableFrom(fieldInfo.FieldType))
+                if (typeof(UnityEventBase).IsAssignableFrom(fieldInfo.FieldType) || (IsFieldSerialized(fieldInfo) && CanContainReferences(fieldInfo.FieldType)))
                 {
-                    tempFields.Add(fieldInfo);
+                    list.Add(fieldInfo);
                 }
             }
             type2 = type2.BaseType;
         }
         while (type2 != null);
-        if (tempFields.Count > 0)
+        if (list.Count > 0)
         {
-            value.unityEventFields = tempFields.ToArray();
+            value.fields = list.ToArray();
         }
-        cachedTypeInfo.Add(type, value);
+        value.isGatheringFields = false;
         return value;
+    }
+
+    private static bool IsFieldSerialized(FieldInfo field)
+    {
+        if (field.IsInitOnly || field.IsNotSerialized)
+        {
+            return false;
+        }
+        if (!field.IsPublic)
+        {
+            return field.IsDefined(typeof(SerializeField), inherit: false);
+        }
+        return true;
+    }
+
+    /// <summary>
+    /// Could a serialized field of this type contain a UnityEvent or a prefab reference?
+    /// </summary>
+    private static bool CanContainReferences(Type type)
+    {
+        if (type.IsArray)
+        {
+            type = type.GetElementType();
+        }
+        else if (type.IsGenericType && type.GetGenericTypeDefinition() == typeof(List<>))
+        {
+            type = type.GetGenericArguments()[0];
+        }
+        if (typeof(UnityEngine.Object).IsAssignableFrom(type))
+        {
+            if (!(type == typeof(UnityEngine.Object)) && !(type == typeof(GameObject)))
+            {
+                return typeof(Component).IsAssignableFrom(type);
+            }
+            return true;
+        }
+        if (type.IsPrimitive || type.IsEnum || type == typeof(string) || !type.IsSerializable)
+        {
+            return false;
+        }
+        TypeInfo typeInfo = GetTypeInfo(type);
+        if (!typeInfo.isGatheringFields)
+        {
+            return typeInfo.fields != null;
+        }
+        return true;
     }
 
     static StaticUnityEventPrevention()
     {
         components = new List<MonoBehaviour>();
+        pendingValidation = new Queue<GameObject>();
+        visitedGameObjects = new HashSet<int>();
         cachedTypeInfo = new Dictionary<Type, TypeInfo>();
-        tempFields = new List<FieldInfo>();
         m_PersistentCalls = typeof(UnityEventBase).GetField("m_PersistentCalls", BindingFlags.Instance | BindingFlags.NonPublic);
         GetListener = Type.GetType("UnityEngine.Events.PersistentCallGroup, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null", throwOnError: true).GetMethod("GetListener", new Type[1] { typeof(int) });
         oneArgument = new object[1];
