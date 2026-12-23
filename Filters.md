@@ -23,6 +23,8 @@
 | 212.193.190.202   | HiddenFromAllServerLists, Blocked                 |
 | 212.193.180.145   | HiddenFromAllServerLists, Blocked                 |
 | 212.193.180.202   | HiddenFromAllServerLists, Blocked                 |
+| 194.58.90.174     | HiddenFromAllServerLists, Blocked                 |
+| 134.0.115.152     | HiddenFromAllServerLists, Blocked                 |
 
 ## Name filters
 | Regex                                                                              | BanFlags                          |
@@ -77,7 +79,8 @@
 | (?i)R[aeilou]{1,2}SSlAKlTSlTPAlHOMElWlPEDl8l2                                      | HiddenFromAllServerLists, Blocked |
 | (?i)\w?[ɅY]\w?[ɅY]\w{2,4}ИKlTSTPAHOMEWlPEDl\dl2                                    | HiddenFromAllServerLists, Blocked |
 | (?i)AYEШHИKИ?TlOP\w{0,2}AOHɅAИHKlTSTPAHOMEWlPED                                    | HiddenFromAllServerLists, Blocked |
-| (?i)TИШИ?\w{0,2}HARussiaWlPEDl8l2                                                  | HiddenFromAllServerLists, Blocked |
+| (?i)(?:TИШИ?&#124;Tl)\w{0,4}H?ARussiaWlPEDl8l2                                     | HiddenFromAllServerLists, Blocked |
+| (?i)PVPULTRA(?:SURVlVAL)?KlTSTPAHOMEWlPEDl8l2                                      | HiddenFromAllServerLists, Blocked |
 
 ## Description filters
 | Regex                                                           | BanFlags                          |
