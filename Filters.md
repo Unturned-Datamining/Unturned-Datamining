@@ -8,6 +8,7 @@
 | 216.57.106.76     | HiddenFromInternetServerList                      |
 | 82.97.246.13      | HiddenFromInternetServerList                      |
 | 185.125.203.18    | HiddenFromInternetServerList                      |
+| 72.56.66.39       | HiddenFromInternetServerList                      |
 | 15.204.133.203    | HiddenFromInternetServerList                      |
 | 120.220.76.83     | HiddenFromInternetServerList                      |
 | 120.220.76.203    | HiddenFromInternetServerList                      |
@@ -26,6 +27,7 @@
 | 212.193.180.202   | HiddenFromAllServerLists, Blocked                 |
 | 194.58.90.174     | HiddenFromAllServerLists, Blocked                 |
 | 134.0.115.152     | HiddenFromAllServerLists, Blocked                 |
+| 212.193.191.68    | HiddenFromAllServerLists, Blocked                 |
 
 ## Name filters
 | Regex                                                                              | BanFlags                          |
@@ -35,10 +37,11 @@
 | (?i)(cheat)                                                                        | HiddenFromAllServerLists, Blocked |
 | (?i)(hack)                                                                         | HiddenFromAllServerLists, Blocked |
 | (?i)(HypnoticClient)                                                               | HiddenFromAllServerLists, Blocked |
-| (?i)CHEAT                                                                          | HiddenFromInternetServerList      |
 | (?i)ɅYЧШИИ(?:bECΠɅATHblИ)?ЧИT                                                      | HiddenFromInternetServerList      |
 | (?i)BESTƩHEAT                                                                      | HiddenFromInternetServerList      |
 | (?i)ɅYЧШИИCOΦT                                                                     | HiddenFromInternetServerList      |
+| (?i)NlGHTMAREBEST5OFT                                                              | HiddenFromInternetServerList      |
+| (?i)ɅYЧШИИ5OΦT                                                                     | HiddenFromInternetServerList      |
 | (?i)(nolag)                                                                        | HiddenFromInternetServerList      |
 | (?i)(HardlineLifeRP)                                                               | HiddenFromInternetServerList      |
 | (?i)(HorizonLifeRP)                                                                | HiddenFromInternetServerList      |
@@ -84,11 +87,13 @@
 | (?i)AYEШHИKИ?TlOP\w{0,2}AOHɅAИHKlTSTPAHOMEWlPED                                    | HiddenFromAllServerLists, Blocked |
 | (?i)(?:TИШИ?&#124;Tl)\w{0,4}H?ARussiaWlPEDl8l2                                     | HiddenFromAllServerLists, Blocked |
 | (?i)PVPULTRA(?:SURVlVAL)?KlTSTPAHOMEWlPEDl8l2                                      | HiddenFromAllServerLists, Blocked |
+| (?i)CATSUWUlRUSSlAlWlPED23l2                                                       | HiddenFromAllServerLists, Blocked |
 
 ## Description filters
 | Regex                                                           | BanFlags                          |
 | --------------------------------------------------------------- | --------------------------------- |
 | (?i)(nightmaresoft)                                             | HiddenFromInternetServerList      |
+| (?i)NIGHTMARE ЛУЧШИЙ                                            | HiddenFromInternetServerList      |
 | QQ群 194684295                                                   | HiddenFromInternetServerList      |
 | QQ群88126722                                                     | HiddenFromInternetServerList      |
 | (?i)[bƅƁΒВＢБ฿][eеẹėéèëＥЭ][bƅƁΒВＢБ฿]?[rгᴦΓＲЯ][iіíïＩⒾ][xхҳẋˣ×Ｘ🅇] | HiddenFromAllServerLists, Blocked |
