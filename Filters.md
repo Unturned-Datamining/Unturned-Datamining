@@ -8,6 +8,7 @@
 | 216.57.106.76     | HiddenFromInternetServerList                      |
 | 82.97.246.13      | HiddenFromInternetServerList                      |
 | 185.125.203.18    | HiddenFromInternetServerList                      |
+| 15.204.133.203    | HiddenFromInternetServerList                      |
 | 120.220.76.83     | HiddenFromInternetServerList                      |
 | 120.220.76.203    | HiddenFromInternetServerList                      |
 | 110.42.96.41      | HiddenFromInternetServerList                      |
@@ -39,6 +40,8 @@
 | (?i)BESTƩHEAT                                                                      | HiddenFromInternetServerList      |
 | (?i)ɅYЧШИИCOΦT                                                                     | HiddenFromInternetServerList      |
 | (?i)(nolag)                                                                        | HiddenFromInternetServerList      |
+| (?i)(HardlineLifeRP)                                                               | HiddenFromInternetServerList      |
+| (?i)(HorizonLifeRP)                                                                | HiddenFromInternetServerList      |
 | (?i)(疯狂水世界)                                                                        | HiddenFromInternetServerList      |
 | (?i)(ZY臭鱼)                                                                         | HiddenFromInternetServerList      |
 | 酋源服                                                                                | HiddenFromInternetServerList      |
@@ -106,6 +109,8 @@
 | Regex                                      | IconPreview                                                                               | BanFlags                          |
 | ------------------------------------------ | ----------------------------------------------------------------------------------------- | --------------------------------- |
 | (?i)(nightmaresoft)                        |                                                                                           | HiddenFromInternetServerList      |
+| (?i)(playhardline.com)                     |                                                                                           | HiddenFromInternetServerList      |
+| (https://i.imgur.com/3iedNHu.png)          | ![https://i.imgur.com/3iedNHu.png](https://i.imgur.com/3iedNHu.png)                       | HiddenFromInternetServerList      |
 | (?i)(bebrix.shop)                          |                                                                                           | HiddenFromAllServerLists, Blocked |
 | https://i.ibb.co/BV34YmZz/2225c7c01af6.jpg | ![https://i.ibb.co/BV34YmZz/2225c7c01af6.jpg](https://i.ibb.co/BV34YmZz/2225c7c01af6.jpg) | HiddenFromAllServerLists, Blocked |
 | https://i.ibb.co/4RQ4sZTH/72165fa08c31.png | ![https://i.ibb.co/4RQ4sZTH/72165fa08c31.png](https://i.ibb.co/4RQ4sZTH/72165fa08c31.png) | HiddenFromAllServerLists, Blocked |
@@ -121,6 +126,10 @@
 | SteamId           | BanFlags                                          |
 | ----------------- | ------------------------------------------------- |
 | 85568392936892330 | MonetizationWarning, HiddenFromInternetServerList |
+| 85568392925961914 | HiddenFromInternetServerList                      |
+| 85568392935880681 | HiddenFromInternetServerList                      |
+| 85568392935919577 | HiddenFromInternetServerList                      |
+| 85568392935919669 | HiddenFromInternetServerList                      |
 | 85568392936404707 | HiddenFromInternetServerList                      |
 | 85568392936620062 | HiddenFromInternetServerList                      |
 | 85568392936891964 | HiddenFromInternetServerList                      |
