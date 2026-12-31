@@ -31,6 +31,7 @@
 | 159.200.1.245     | HiddenFromAllServerLists, Blocked                 |
 | 159.200.0.139     | HiddenFromAllServerLists, Blocked                 |
 | 159.200.2.95      | HiddenFromAllServerLists, Blocked                 |
+| 159.200.2.120     | HiddenFromAllServerLists, Blocked                 |
 
 ## Name filters
 | Regex                                                                              | BanFlags                          |
@@ -96,6 +97,7 @@
 | (?i)GRAVlTYFALLSlRUSSlAlWlPED28l2                                                  | HiddenFromAllServerLists, Blocked |
 | (?i)HAPPYNEWYEARKlTSTPAHOMEWlPED3ll2                                               | HiddenFromAllServerLists, Blocked |
 | (?i)HOBOΓOДHИИlRUSSlAlWlPED3ll2                                                    | HiddenFromAllServerLists, Blocked |
+| (?i)NOVlYGODlRUSSlAlWlPED3ll2                                                      | HiddenFromAllServerLists, Blocked |
 
 ## Description filters
 | Regex                                                           | BanFlags                          |
