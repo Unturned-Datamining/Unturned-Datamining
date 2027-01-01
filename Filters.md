@@ -30,8 +30,8 @@
 | 212.193.191.68    | HiddenFromAllServerLists, Blocked                 |
 | 159.200.1.245     | HiddenFromAllServerLists, Blocked                 |
 | 159.200.0.139     | HiddenFromAllServerLists, Blocked                 |
-| 159.200.2.95      | HiddenFromAllServerLists, Blocked                 |
-| 159.200.2.120     | HiddenFromAllServerLists, Blocked                 |
+| 159.200.3.36      | HiddenFromAllServerLists, Blocked                 |
+| 159.200.2.0/24    | HiddenFromAllServerLists, Blocked                 |
 
 ## Name filters
 | Regex                                                                              | BanFlags                          |
@@ -85,19 +85,17 @@
 | (?i)b\wm[ЖЭ]{2}lklts                                                               | HiddenFromAllServerLists, Blocked |
 | (?i)A[3Z]A[3Z]lNKlTSlTPAlHOMElWlPEDO4l2                                            | HiddenFromAllServerLists, Blocked |
 | (?i)(?:H[oaeui]\w{5}NNY)KlTSlTPAlHOMElWlPEDO4l2                                    | HiddenFromAllServerLists, Blocked |
-| (?i)THEBESTKlTSTPAHOMEWlPEDl5l2                                                    | HiddenFromAllServerLists, Blocked |
 | (?i)R[aeilou]{1,2}SSlAKlTSlTPAlHOMElWlPEDl8l2                                      | HiddenFromAllServerLists, Blocked |
 | (?i)\w?[ɅY]\w?[ɅY]\w{2,4}ИKlTSTPAHOMEWlPEDl\dl2                                    | HiddenFromAllServerLists, Blocked |
 | (?i)AYEШHИKИ?TlOP\w{0,2}AOHɅAИHKlTSTPAHOMEWlPED                                    | HiddenFromAllServerLists, Blocked |
 | (?i)(?:TИШИ?&#124;Tl)\w{0,4}H?ARussiaWlPEDl8l2                                     | HiddenFromAllServerLists, Blocked |
-| (?i)PVPULTRA(?:SURVlVAL)?KlTSTPAHOMEWlPEDl8l2                                      | HiddenFromAllServerLists, Blocked |
-| (?i)CATSUWUlRUSSlAlWlPED23l2                                                       | HiddenFromAllServerLists, Blocked |
 | (?i)PDlDDYKlTSTPAHOMEWlPED23l2                                                     | HiddenFromAllServerLists, Blocked |
 | (?i)UWUHENTAllRUSSlAlWlPED25l2                                                     | HiddenFromAllServerLists, Blocked |
 | (?i)GRAVlTYFALLSlRUSSlAlWlPED28l2                                                  | HiddenFromAllServerLists, Blocked |
 | (?i)HAPPYNEWYEARKlTSTPAHOMEWlPED3ll2                                               | HiddenFromAllServerLists, Blocked |
 | (?i)HOBOΓOДHИИlRUSSlAlWlPED3ll2                                                    | HiddenFromAllServerLists, Blocked |
 | (?i)NOVlYGODlRUSSlAlWlPED3ll2                                                      | HiddenFromAllServerLists, Blocked |
+| (?i)NOGOVODNYlRUSSlAlWlPEDOlOl                                                     | HiddenFromAllServerLists, Blocked |
 
 ## Description filters
 | Regex                                                           | BanFlags                          |
